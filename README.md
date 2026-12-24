@@ -19,6 +19,25 @@ A Tableau-based data analytics project exploring Formula 1 race results, driver 
 
 The `.twbx` files can be downloaded and opened in Tableau Desktop. The ZIP is a supporting bundle and is not required to open the published Tableau views.
 
+## About me
+
+Hi, I'm **Gaurav Dhakar**. I created this project as part of my data analytics learning journey and the Skillwallet assignment. I wanted to explore Formula 1 data and turn the available race records into something that is easier to understand through charts, filters, and a dashboard.
+
+## How I built this project
+
+I started by understanding the available Formula 1 workbook and the questions the analysis should answer. Then I prepared the data for analysis, explored different performance and race-related measures, and built visualizations in Tableau. I brought the useful views together into an interactive dashboard and arranged the analysis as a story so that someone can explore the results step by step.
+
+While working on it, I focused on:
+- Comparing driver and team performance across seasons.
+- Looking at race participation by country and circuit.
+- Exploring podiums, tyre records, and DNF/reliability patterns.
+- Using filters and clear chart layouts to make the dashboard easier to explore.
+- Checking the source data and documenting limitations instead of treating every record as official statistics.
+
+## What I learned
+
+This project gave me practical experience with data preparation, exploratory analysis, choosing suitable visualizations, building Tableau dashboards and stories, and presenting findings with the right context. It also taught me why checking data quality is important before drawing conclusions.
+
 ## Project objectives
 
 - Explore driver performance and points across seasons.
