@@ -65,7 +65,3 @@ This analysis is based on the supplied project workbook and prepared extracts. T
 - Tableau story workbook (`.twbx`)
 - Complete supporting project package (`.zip`)
 - Project documentation (this README)
-
-## Demonstration
-
-A separate demo video link has not yet been added. Add it here after recording and uploading your project walkthrough.
