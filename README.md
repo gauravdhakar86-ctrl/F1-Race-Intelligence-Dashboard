@@ -4,6 +4,15 @@ A Tableau-based data analytics project exploring Formula 1 race results, driver 
 
 ## Live Tableau views
 
+## Project screenshots
+
+### Interactive dashboard
+![F1 Race Intelligence Dashboard](./-%20dashboard-screenshot.jpg)
+
+### Tableau story
+![F1 Race Intelligence Story](./-%20story-1-screenshot.jpg)
+
+
 | Deliverable | Link |
 |---|---|
 | Interactive dashboard | [Open F1 Race Intelligence Dashboard](https://public.tableau.com/views/F1RaceIntelligenceDashboard_/F1RaceIntelligenceDashboard?:language=en-US&publish=yes) |
