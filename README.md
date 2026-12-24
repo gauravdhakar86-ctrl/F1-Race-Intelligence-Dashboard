@@ -3,13 +3,15 @@
 ## Project overview
 This project presents a Tableau-based exploration of Formula 1 data, including driver performance, team/constructor trends, tyre compound records, circuit and country participation, podium achievements, and reliability indicators.
 
-## Tableau deliverables
-The project package includes two Tableau packaged workbooks supplied for this project:
+## Tableau Public deliverables
+- **Dashboard:** [F1 Race Intelligence Dashboard](https://public.tableau.com/views/F1RaceIntelligenceDashboard_/F1RaceIntelligenceDashboard?:language=en-US&publish=yes)
+- **Story:** [F1 Race Intelligence Story](https://public.tableau.com/views/story1_17980979893720/F1RaceIntelligenceStory?:language=en-US&publish=yes)
 
-- **Main dashboard workbook:** `F1 Race Intelligence Dashboard..twbx`
-- **Story workbook:** `story 1.twbx`
+## Tableau workbook files
+- Main dashboard workbook: `F1 Race Intelligence Dashboard..twbx`
+- Story workbook: `story 1.twbx`
 
-Upload both `.twbx` files to the repository root alongside this README so reviewers can download and inspect them. Open each file in Tableau Public Desktop to review the dashboard/story and publish it to your own Tableau Public profile where permitted.
+Upload both packaged workbooks to the repository root so reviewers can download and inspect the editable Tableau files.
 
 ## Project package
 The ZIP package contains prepared project materials, including processed datasets, analysis outputs, documentation, charts, and dashboard support files.
@@ -23,10 +25,6 @@ The ZIP package contains prepared project materials, including processed dataset
 ## Important data-quality note
 The analysis describes the supplied workbook only. The source data contains placeholder qualifying records and chronology/consistency issues, and the 2026 data may be incomplete. Results should not be treated as verified official FIA or Formula 1 statistics.
 
-## Tableau Public links
-- Dashboard: add your published Tableau Public URL here.
-- Story: add your published Tableau Public Story URL here.
-
 ## Demonstration
 - Demo video: add the demonstration link here after recording.
 
@@ -34,4 +32,4 @@ The analysis describes the supplied workbook only. The source data contains plac
 - Project ZIP package
 - Tableau dashboard workbook (`.twbx`)
 - Tableau story workbook (`.twbx`)
-- This README
+- README and project documentation
